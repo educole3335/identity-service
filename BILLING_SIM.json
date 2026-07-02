@@ -1,0 +1,10 @@
+{
+  "project": "identity-service",
+  "components": {
+    "passport_local": {"unit": "free", "price_low": 0.0, "price_high": 0.0},
+    "express_session": {"unit": "free", "price_low": 0.0, "price_high": 0.0}
+  },
+  "assumptions": {},
+  "estimated_monthly": 0.0,
+  "notes": "100% gratis. Autenticación local con Passport.js, sin Cognito ni servicios cloud."
+}
